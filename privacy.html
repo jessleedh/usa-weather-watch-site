@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — USA Daily Weather &amp; Disaster Watch</title>
+  <meta name="description" content="Privacy Policy for USA Daily Weather &amp; Disaster Watch YouTube Data API v3 application." />
+  <style>
+    :root {
+      --bg: #0b1220;
+      --card: #121c30;
+      --border: #253452;
+      --text: #eef3fb;
+      --muted: #9db0ce;
+      --accent: #38bdf8;
+      --warn: #facc15;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+    }
+    header {
+      border-bottom: 1px solid var(--border);
+      background: #0f172a;
+    }
+    .wrap {
+      max-width: 880px;
+      margin: 0 auto;
+      padding: 20px 24px;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand {
+      font-weight: 800;
+      font-size: 1.05rem;
+      color: var(--warn);
+      text-decoration: none;
+    }
+    .nav-links a {
+      color: var(--text);
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 0.95rem;
+      font-weight: 600;
+    }
+    .nav-links a:hover { color: var(--accent); text-decoration: underline; }
+    main { max-width: 880px; margin: 0 auto; padding: 36px 24px 56px; }
+    .box {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+    }
+    h1 { margin: 0 0 8px; font-size: 1.8rem; }
+    h2 { margin: 26px 0 8px; font-size: 1.18rem; color: var(--accent); }
+    p { margin: 0 0 12px; }
+    ul { padding-left: 20px; margin: 6px 0 14px; }
+    li { margin-bottom: 6px; }
+    .meta { color: var(--muted); font-size: 0.92rem; margin-bottom: 20px; }
+    a { color: var(--accent); }
+    code {
+      background: #0b1220;
+      border: 1px solid var(--border);
+      border-radius: 4px;
+      padding: 2px 6px;
+      font-size: 0.9em;
+    }
+    footer {
+      border-top: 1px solid var(--border);
+      padding: 24px;
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.9rem;
+    }
+    footer a { color: var(--accent); margin: 0 10px; }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap">
+      <nav>
+        <a class="brand" href="./index.html">USA Daily Weather &amp; Disaster Watch</a>
+        <div class="nav-links">
+          <a href="./index.html">Home</a>
+          <a href="./privacy.html">Privacy Policy</a>
+          <a href="./terms.html">Terms of Service</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="box">
+      <h1>Privacy Policy</h1>
+      <p class="meta">Effective Date: November 30, 2026 &nbsp;|&nbsp; Application: USA Daily Weather &amp; Disaster Watch</p>
+
+      <p>
+        This Privacy Policy explains how <strong>USA Daily Weather &amp; Disaster Watch</strong> ("the Application") accesses,
+        uses, stores, and protects Google user data obtained through Google OAuth 2.0 and the YouTube Data API v3.
+      </p>
+
+      <h2>1. Purpose &amp; Scope of the Application</h2>
+      <p>
+        The Application is a single-owner desktop automation tool operated solely by the owner of the
+        <a href="https://www.youtube.com/@lolstationworld" target="_blank" rel="noopener noreferrer">LOL Station World (@lolstationworld)</a>
+        YouTube channel to upload daily U.S. weather and disaster safety briefing videos produced from public U.S. government data
+        (NOAA, NWS, USGS, and FAA). The Application is not offered to the general public for third-party account sign-ins.
+      </p>
+
+      <h2>2. Google API &amp; YouTube Data Accessed</h2>
+      <p>When authorized by the channel owner via Google OAuth 2.0, the Application requests only the minimum scopes required:</p>
+      <ul>
+        <li><code>https://www.googleapis.com/auth/youtube.upload</code> — Used solely to upload generated MP4 video files and associated metadata (title, description, tags, and privacy/scheduled visibility status) to the authorized YouTube channel.</li>
+        <li><code>https://www.googleapis.com/auth/youtube.readonly</code> — Used solely to read the authorized channel's ID and title (as a safety lock to prevent uploading to the wrong channel) and to verify post-upload processing and privacy status.</li>
+      </ul>
+      <p>
+        The Application does <strong>not</strong> access Gmail, Google Drive, Google Contacts, private messages, YouTube watch history,
+        subscriptions, comments, or any other Google user data.
+      </p>
+
+      <h2>3. How Data Is Used</h2>
+      <ul>
+        <li>To authenticate the channel owner's local upload script with YouTube Data API v3.</li>
+        <li>To verify that uploads are directed strictly to the authorized target YouTube channel ID.</li>
+        <li>To upload daily weather briefing videos and verify upload completion and privacy status.</li>
+      </ul>
+
+      <h2>4. Data Storage, Security &amp; Retention</h2>
+      <ul>
+        <li><strong>Local Storage Only:</strong> OAuth 2.0 access tokens, refresh tokens, and local upload history (video IDs, timestamps, and file SHA-256 hashes for duplicate prevention) are stored strictly on the channel owner's local Windows computer.</li>
+        <li><strong>No External Database or Cloud Sharing:</strong> The Application does not operate external user databases, does not transmit Google user data to third-party servers, and does not place tracking cookies or third-party advertising scripts on this site.</li>
+        <li><strong>Retention:</strong> Tokens remain stored locally only until revoked by the user or deleted from the local machine.</li>
+      </ul>
+
+      <h2>5. No Data Sharing, Selling, or AI/ML Training</h2>
+      <p>
+        The Application does <strong>not</strong> sell, rent, trade, transfer, or disclose Google user data to any third party,
+        advertiser, data broker, or external service. Google API data is never used to train generalized AI or machine learning models.
+      </p>
+
+      <h2>6. Google API Services User Data Policy (Limited Use)</h2>
+      <p>
+        USA Daily Weather &amp; Disaster Watch's use and transfer to any other app of information received from Google APIs will adhere to the
+        <a href="https://developers.google.com/terms/api-services-user-data-policy" target="_blank" rel="noopener noreferrer">Google API Services User Data Policy</a>,
+        including the Limited Use requirements.
+      </p>
+
+      <h2>7. YouTube API Services &amp; Google Privacy Policy</h2>
+      <p>
+        This Application uses YouTube API Services. By using this Application, you also acknowledge the
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google Privacy Policy</a>
+        and the <a href="https://www.youtube.com/t/terms" target="_blank" rel="noopener noreferrer">YouTube Terms of Service</a>.
+      </p>
+
+      <h2>8. Revoking Access &amp; Deleting Data</h2>
+      <p>
+        The authorized user may revoke the Application's access to their Google/YouTube account at any time via the
+        <a href="https://myaccount.google.com/permissions" target="_blank" rel="noopener noreferrer">Google Account Security Permissions page</a>.
+        Deleting the local token file (<code>youtube_token.json</code>) immediately removes all locally stored credentials.
+      </p>
+
+      <h2>9. Contact Information</h2>
+      <p>
+        For privacy inquiries or data-deletion requests, please contact the developer using the official support email
+        registered on the Google Cloud OAuth consent screen for <strong>USA Daily Weather &amp; Disaster Watch</strong>.
+      </p>
+    </div>
+  </main>
+
+  <footer>
+    <div>
+      <a href="./index.html">Home</a>
+      <a href="./privacy.html">Privacy Policy</a>
+      <a href="./terms.html">Terms of Service</a>
+    </div>
+    <p style="margin-top: 10px;">&copy; 2026 USA Daily Weather &amp; Disaster Watch (LOL Station World).</p>
+  </footer>
+</body>
+</html>
